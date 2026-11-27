@@ -1,4 +1,4 @@
-# AI Ops Platform
+# Personal AI Platform
 
 > A private AI operating system: one orchestrator, specialised models with defined roles, a structured memory, local compute for confidential work, and automation that runs without me. Built and operated in my own time, used every day.
 
@@ -8,7 +8,7 @@
 ![Access](https://img.shields.io/badge/open_ports-0-C8102E?style=flat-square)
 
 <p align="center">
-  <img src="docs/architecture.svg" alt="Six-layer architecture of the AI ops platform" width="100%">
+  <img src="docs/architecture.svg" alt="Six-layer architecture of the personal AI platform" width="100%">
 </p>
 
 ## At a glance
@@ -31,6 +31,8 @@ AI is only useful when it is reliable, governed and connected to real work. I wa
 ## Model routing
 
 One orchestrator decides which model handles which task, collects the results and checks them before anything is written to memory or code.
+
+<p align="center"><img src="docs/routing.svg" alt="Model routing matrix by data class" width="100%"></p>
 
 | Model / tool | Role | Used for | Data clearance |
 | --- | --- | --- | --- |
@@ -65,6 +67,8 @@ Every area of my work has the same three registers – **decisions, tasks, log**
 The method is documented in [project-memory](https://github.com/sinanc-builds/project-memory).
 
 ## How work gets done
+
+<p align="center"><img src="docs/flow.svg" alt="Task flow from request to logged result" width="100%"></p>
 
 Every recurring task has three parts:
 

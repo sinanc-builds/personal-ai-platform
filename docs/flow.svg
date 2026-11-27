@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1280" height="420" fill="#15202B"/><rect y="412" width="1280" height="8" fill="#C8102E"/>
+<text x="60" y="62" fill="#C8102E" font-size="15" font-weight="700" letter-spacing="3">HOW A TASK FLOWS</text>
+<text x="60" y="98" fill="#FFFFFF" font-size="30" font-weight="700">From request to logged result, with a human gate</text>
+<rect x="60" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="80" y="194" fill="#C8102E" font-size="26" font-weight="700">1</text><text x="80" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Request</text>
+<text x="80" y="262" fill="#9FB3C8" font-size="13">from chat, phone</text>
+<text x="80" y="284" fill="#9FB3C8" font-size="13">or automation</text>
+<path d="M211 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M223 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="228" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="248" y="194" fill="#C8102E" font-size="26" font-weight="700">2</text><text x="248" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Orchestrator</text>
+<text x="248" y="262" fill="#9FB3C8" font-size="13">reads memory,</text>
+<text x="248" y="284" fill="#9FB3C8" font-size="13">sharpens the brief</text>
+<path d="M379 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M391 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="396" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="416" y="194" fill="#C8102E" font-size="26" font-weight="700">3</text><text x="416" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Route</text>
+<text x="416" y="262" fill="#9FB3C8" font-size="13">cheapest model that</text>
+<text x="416" y="284" fill="#9FB3C8" font-size="13">is safe for the data</text>
+<path d="M547 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M559 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="564" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="584" y="194" fill="#C8102E" font-size="26" font-weight="700">4</text><text x="584" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Execute</text>
+<text x="584" y="262" fill="#9FB3C8" font-size="13">models, local GPU,</text>
+<text x="584" y="284" fill="#9FB3C8" font-size="13">workflows, tools</text>
+<path d="M715 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M727 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="732" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="752" y="194" fill="#C8102E" font-size="26" font-weight="700">5</text><text x="752" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Check</text>
+<text x="752" y="262" fill="#9FB3C8" font-size="13">against the</text>
+<text x="752" y="284" fill="#9FB3C8" font-size="13">acceptance list</text>
+<path d="M883 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M895 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="900" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#C8102E" stroke-width="2"/>
+<text x="920" y="194" fill="#C8102E" font-size="26" font-weight="700">6</text><text x="920" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Approve</text>
+<text x="920" y="262" fill="#9FB3C8" font-size="13">I sign off on</text>
+<text x="920" y="284" fill="#9FB3C8" font-size="13">anything that matters</text>
+<path d="M1051 235 l12 0" stroke="#9FB3C8" stroke-width="2"/><path d="M1063 235 l-7 -5 l0 10 z" fill="#9FB3C8"/>
+<rect x="1068" y="150" width="148" height="170" rx="10" fill="#1E2C3A" stroke="#3B4D60" stroke-width="1"/>
+<text x="1088" y="194" fill="#C8102E" font-size="26" font-weight="700">7</text><text x="1088" y="230" fill="#FFFFFF" font-size="17" font-weight="700">Log</text>
+<text x="1088" y="262" fill="#9FB3C8" font-size="13">decision, task or</text>
+<text x="1088" y="284" fill="#9FB3C8" font-size="13">knowledge in memory</text>
+<text x="60" y="365" fill="#9FB3C8" font-size="15">Errors are fixed in the playbook, not in the chat · a task asked for twice becomes a skill proposal, by the third time it is built</text>
+</svg>
