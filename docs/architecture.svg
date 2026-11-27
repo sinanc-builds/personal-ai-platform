@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <rect width="1280" height="760" fill="#15202B"/>
   <rect x="0" y="752" width="1280" height="8" fill="#C8102E"/>
-  <text x="60" y="62" fill="#C8102E" font-size="15" font-weight="700" letter-spacing="3">PERSONAL AI PLATFORM</text>
+  <text x="60" y="62" fill="#C8102E" font-size="15" font-weight="700" letter-spacing="3">AI OPS PLATFORM</text>
   <text x="60" y="98" fill="#FFFFFF" font-size="30" font-weight="700">Six layers, one source of truth, humans approve</text>
 
   <!-- Orchestration top -->

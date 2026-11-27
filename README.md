@@ -1,4 +1,4 @@
-# Personal AI Platform
+# AI Ops Platform
 
 > A private AI operating system: one orchestrator, specialised models with defined roles, a structured memory, local compute for confidential work, and automation that runs without me. Built and operated in my own time, used every day.
 
@@ -8,7 +8,7 @@
 ![Access](https://img.shields.io/badge/open_ports-0-C8102E?style=flat-square)
 
 <p align="center">
-  <img src="docs/architecture.svg" alt="Six-layer architecture of the personal AI platform" width="100%">
+  <img src="docs/architecture.svg" alt="Six-layer architecture of the AI ops platform" width="100%">
 </p>
 
 ## At a glance
