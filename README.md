@@ -1,11 +1,13 @@
 # Personal AI Platform
 
-> A private AI operating system: one orchestrator, specialised models with defined roles, a structured memory, local compute for confidential work, and automation that runs without me. Built and operated in my own time, used every day.
+> One orchestrator, specialised models with defined roles, a structured memory, local compute for confidential work, and automation that runs without me.
+
+*Architecture and practice documentation of a setup I run every day. Configurations stay private; anonymised samples and example workflows will follow.*
 
 ![Status](https://img.shields.io/badge/platform-operational-2E7D32?style=flat-square)
 ![Orchestration](https://img.shields.io/badge/orchestration-Claude-15202B?style=flat-square)
 ![Local AI](https://img.shields.io/badge/local_AI-RTX_4090-15202B?style=flat-square)
-![Access](https://img.shields.io/badge/open_ports-0-C8102E?style=flat-square)
+![Access](https://img.shields.io/badge/inbound_port_forwarding-none-C8102E?style=flat-square)
 
 <p align="center">
   <img src="docs/architecture.svg" alt="Six-layer architecture of the personal AI platform" width="100%">
@@ -20,7 +22,7 @@
 | **3** data classes | red, yellow, green – they decide which model may see what |
 | **2** memory vaults | one for daily work, one isolated for confidential material |
 | **3** backup copies | encrypted, on two targets plus an offline disk |
-| **0** open ports | remote access through a private mesh network only |
+| **0** inbound port forwards | remote access through a private mesh network only |
 | **12** custom commands | repeatable thinking tools such as `/decide`, `/fact-check`, `/red-team` |
 | **1** rule above all | nothing that matters changes without my approval |
 
@@ -53,7 +55,7 @@ Model choice follows three tiers: the cheapest model that does the job safely. S
 | 🟡 Yellow | internal projects, home configuration, personal coaching data | working vault | orchestrator; second models without third-party names |
 | 🟢 Green | public knowledge, templates, skills | working vault | all models |
 
-Permission rules and hooks ask before every access to the confidential vault. Because such rules can be bypassed by scripts, the real protection is physical separation: the orchestrator cannot reach the vault until I grant access for a single session. Training opt-outs are set for every cloud provider, and session transcripts are treated as confidential.
+Access to the confidential vault is controlled in layers: it lives outside every working folder, deny rules and a pre-tool hook block access by default, and it is opened only when I release it for one session. Rules like these can be bypassed by scripts, so they are not the only safeguard: confidential material is processed by local models by default, and the vault is never opened in an editor with AI completion. Training opt-outs are set for every cloud provider, and session transcripts are treated as confidential.
 
 ## Memory
 
@@ -82,7 +84,7 @@ Errors are fixed in the playbook, not in the chat. A task asked for twice become
 
 ## Security
 
-- **Zero open ports.** Remote access through a Tailscale mesh; the few public webhooks run through Cloudflare Tunnel.
+- **No inbound port forwarding.** Remote access runs through a Tailscale mesh. The few public webhooks reach n8n through an outbound Cloudflare Tunnel, limited to those endpoints.
 - **Key-only SSH** with a passphrase-protected key; no password logins.
 - **Secrets never enter a repository:** credentials live only in local env files, `gitleaks` runs before every commit, GitHub push protection is on.
 - **Third-party skills are vetted** before use: source read as text, scanned for prompt injection and data exfiltration, telemetry off, single skills adopted instead of whole collections, assessment recorded.
@@ -113,7 +115,7 @@ Errors are fixed in the playbook, not in the chat. A task asked for twice become
 | Backup instead of RAID on the NAS | RAID protects uptime, not data. Encrypted 3-2-1 backups protect what matters. |
 | A local model is admitted only after a test | It must answer at least 16 of 20 questions on my own German documents correctly, with the right source. |
 | No new tool without a concrete workflow | Functionality beats complexity. Every tool has to earn its place. |
-| Physical separation for confidential data | Permission rules are a hurdle, not a wall. |
+| Layered access control for confidential data | Permission rules are a hurdle, not a wall, so location, hooks, local processing and per-session release work together. |
 | Fixed models per subagent | Without them, delegation silently runs on the most expensive model. |
 
 ## Domain modules
